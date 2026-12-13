@@ -14,9 +14,5 @@ if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').match
 const dialog=$('#image-dialog'), dialogImage=$('#dialog-image');let lastTrigger=null;
 $$('[data-image]').forEach(button=>button.addEventListener('click',()=>{lastTrigger=button;dialogImage.src=button.dataset.image;dialogImage.alt=button.dataset.caption;$('#image-caption').textContent=button.dataset.caption;dialog.showModal();}));
 $('#close-dialog').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});dialog.addEventListener('close',()=>lastTrigger?.focus());
-const video=$('#demo-video'), placeholder=$('#video-placeholder');
-function available(){video.hidden=false;placeholder.hidden=true;}
-function unavailable(){video.hidden=true;placeholder.hidden=false;}
-video.addEventListener('loadedmetadata',available);video.addEventListener('error',unavailable);$('source',video).addEventListener('error',unavailable);if(video.readyState>=1)available();
 $('#year').textContent=new Date().getFullYear();
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion:reduce)').matches){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}});},{threshold:.08});$$('.benefits article,.model-card,.integration-grid article,.cal-visual,.compat').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('reveal-ready');observer.observe(el);}});}
