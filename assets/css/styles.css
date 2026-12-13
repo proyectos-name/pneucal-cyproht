@@ -13,3 +13,13 @@
 .video-fallback a{text-decoration:underline;text-underline-offset:3px;}
 
 .video-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px}.video-actions button{border:0;background:#f47535;color:#151613;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer}.video-actions span{font-size:.8rem;color:#e5e5e0}#demo-video{position:relative;z-index:1;visibility:visible;opacity:1;pointer-events:auto;background:#111}
+
+/* Logo CYPROHT actualizado */
+.brand{display:inline-flex;align-items:center;gap:0;line-height:1;flex-shrink:0}
+.brand-logo-wrap{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.brand-logo{display:block;width:clamp(180px,19vw,280px);height:auto;max-width:100%}
+.brand-logo-wrap small{display:block;padding-left:6px;font-size:11px;letter-spacing:.24em;font-weight:700;color:#b7b9b2}
+.footer .brand-logo{width:clamp(170px,17vw,250px)}
+.footer .brand-logo-wrap small{color:#d0d3c9}
+@media(max-width:800px){.brand-logo{width:210px}.footer .brand-logo{width:210px}.brand-logo-wrap small{font-size:10px;letter-spacing:.2em}}
+@media(max-width:540px){.brand-logo{width:180px}.footer .brand-logo{width:180px}.brand-logo-wrap small{font-size:9px;letter-spacing:.16em;padding-left:4px}}
