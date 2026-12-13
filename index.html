@@ -9,8 +9,8 @@
         content="PNEUCAL BASIC y ORIGIN, dispositivos CYPROHT para la colocación mecanizada de calibradores de espesor de shotcrete en minería subterránea.">
     <title>PNEUCAL | Innovación minera · CYPROHT</title>
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="assets/css/styles.css?v=video-final">
-    <script src="assets/js/app.js?v=video-final" defer></script>
+    <link rel="stylesheet" href="assets/css/styles.css?v=github-20261212">
+    <script src="assets/js/app.js?v=github-20261212" defer></script>
 </head>
 
 <body>
@@ -242,15 +242,15 @@
                 <div class="video-shell">
                     <div class="video-top"><span><i></i> CYPROHT / FIELD DEMO</span><span>4:5</span></div>
                     <div class="video-frame" id="video-frame">
-                        <video id="demo-video" controls playsinline preload="auto"
-                               poster="assets/img/video-portada.webp"
+                        <video id="demo-video" controls playsinline preload="metadata"
+                               src="./assets/videos/pneucal-en-campo.mp4"
                                aria-label="Video de funcionamiento PNEUCAL">
-                            <source src="./assets/videos/pneucal-demostracion.mp4" type="video/mp4">
                             Tu navegador no admite la reproducción de videos.
                         </video>
                     </div>
                     <div class="video-bottom"><span>TECNOLOGÍA EN MOVIMIENTO</span><span>PNEUCAL / CY</span></div>
-                    <p class="video-fallback"><a href="./assets/videos/pneucal-demostracion.mp4" target="_blank" rel="noopener">Abrir video directamente ↗</a></p>
+                    <div class="video-actions"><button type="button" id="demo-play">▶ Reproducir video</button><span id="demo-status" role="status" aria-live="polite"></span></div>
+                    <p class="video-fallback"><a href="./assets/videos/pneucal-en-campo.mp4" target="_blank" rel="noopener">Abrir video directamente ↗</a></p>
                 </div>
             </div>
         </section>
@@ -316,6 +316,21 @@
                 id="close-dialog" aria-label="Cerrar imagen">×</button></div><img id="dialog-image"
             alt="Vista ampliada del producto">
     </dialog>
+<script>
+(() => {
+  const video = document.getElementById('demo-video');
+  const button = document.getElementById('demo-play');
+  const status = document.getElementById('demo-status');
+  button.addEventListener('click', async () => {
+    try { if (video.paused) await video.play(); else video.pause(); }
+    catch (error) { status.textContent = 'No se pudo reproducir. Usa el enlace para abrir el MP4 directamente.'; }
+  });
+  video.addEventListener('playing', () => { button.textContent = 'Ⅱ Pausar video'; status.textContent = ''; });
+  video.addEventListener('pause', () => { button.textContent = '▶ Reproducir video'; });
+  video.addEventListener('ended', () => { button.textContent = '▶ Reproducir video'; });
+  video.addEventListener('error', () => { status.textContent = 'No se pudo cargar el MP4. Comprueba que el archivo esté publicado.'; });
+})();
+</script>
 </body>
 
 </html>

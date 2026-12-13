@@ -1,10 +1,13 @@
-# PNEUCAL — edición final con video incluido
+# PNEUCAL — publicación en GitHub
 
-1. Descomprime este ZIP en una carpeta NUEVA.
-2. Abre index.html en Chrome o Edge. También puedes usar Live Server.
-3. Ve a Demostración y pulsa los controles nativos del video. Si no funciona, usa «Abrir video directamente».
-4. El único video ya está incluido en assets/videos/pneucal-demostracion.mp4. No tienes que agregarlo nuevamente.
-5. Para reemplazarlo, conserva exactamente ese nombre y formato MP4 H.264/AAC. El video actual tiene proporción 4:5 y fue optimizado para la web.
-6. Para publicar, sube index.html, assets y .nojekyll a la raíz del repositorio, no la carpeta contenedora. Actualiza también el MP4. En GitHub Pages configura main / (root). Comprueba que la versión publicada sea la nueva.
+El video está incluido. No renombres ni muevas los archivos.
 
-No se requiere ninguna instalación ni credenciales. El sitio es informativo. Antes de publicarlo, valida las especificaciones comerciales y permisos de las fotografías.
+1. Extrae el ZIP por completo. Abre la carpeta que contiene `index.html`.
+2. Abre `index.html` en Chrome o Edge, o usa Live Server. En Demostración pulsa Reproducir video.
+3. En GitHub, sube **el contenido** de esta carpeta a la raíz del repositorio: `index.html`, `assets/`, `.nojekyll` y este archivo. No subas el ZIP ni una carpeta contenedora.
+4. En Settings > Pages elige Deploy from a branch, main, / (root), Save.
+5. Cuando termine el despliegue, abre la URL de Pages y actualiza con Ctrl+F5. Si ya existía una versión, reemplaza todos los archivos; el nuevo video se llama `pneucal-en-campo.mp4`.
+6. Para verificar el MP4 publicado, añade `/assets/videos/pneucal-en-campo.mp4` a la URL base del sitio.
+
+Video: MP4 H.264/AAC, 864 × 1080, 4:5, 59 s, 16.92 MB.
+No se necesita backend ni credenciales. El reproductor no depende de app.js ni de servicios externos.
