@@ -1,0 +1,4 @@
+Añade aquí UN SOLO video con el nombre exacto:
+pneucal-demostracion.mp4
+Formato: MP4 (H.264 + AAC), vertical 3:4, 1080 x 1440 px.
+No necesitas modificar el código. Recarga la página tras copiarlo.
