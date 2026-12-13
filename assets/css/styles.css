@@ -14,17 +14,12 @@
 
 .video-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px}.video-actions button{border:0;background:#f47535;color:#151613;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer}.video-actions span{font-size:.8rem;color:#e5e5e0}#demo-video{position:relative;z-index:1;visibility:visible;opacity:1;pointer-events:auto;background:#111}
 
-
-
-/* Logo CYPROHT actualizado */
-.brand{display:inline-flex;align-items:center;gap:0;line-height:1;flex-shrink:0}
-.brand-logo-wrap{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
-.header .brand-logo{display:block;width:118px;height:auto;max-width:100%;filter:drop-shadow(0 2px 8px rgba(0,0,0,.22))}
-.header .brand-logo-wrap small{display:block;padding-left:4px;font-size:8px;letter-spacing:.28em;font-weight:700;color:#b7b9b2;line-height:1.1}
-.footer .brand-logo{display:block;width:145px;height:auto;max-width:100%;filter:drop-shadow(0 2px 8px rgba(0,0,0,.22))}
-.footer .brand-logo-wrap small{display:block;padding-left:4px;font-size:8px;letter-spacing:.26em;font-weight:700;color:#d0d3c9;line-height:1.1}
+/* Identidad CYPROHT: solo imagen, centrada en su espacio. */
+.brand{display:inline-flex;align-items:center;justify-content:center;gap:0;flex-shrink:0;line-height:1;padding:8px 0}
+.header .brand-logo,.footer .brand-logo{display:block;object-fit:contain;object-position:center;width:118px;height:auto;max-width:100%;flex:none}
 .nav-shell{min-height:72px}
 .footer-grid{align-items:center}
-@media(max-width:800px){.header .brand-logo{width:108px}.footer .brand-logo{width:132px}.header .brand-logo-wrap small,.footer .brand-logo-wrap small{font-size:7px;letter-spacing:.22em}}
-@media(max-width:540px){.header .brand-logo{width:94px}.footer .brand-logo{width:118px}.header .brand-logo-wrap small,.footer .brand-logo-wrap small{font-size:6.5px;letter-spacing:.16em;padding-left:3px}.nav-shell{min-height:68px}}
-
+.footer .brand{justify-self:start;align-self:center}
+.footer .brand-logo{width:145px}
+@media(max-width:800px){.header .brand-logo{width:108px}.footer .brand-logo{width:132px}}
+@media(max-width:540px){.header .brand-logo{width:100px}.footer .brand-logo{width:118px}.nav-shell{min-height:66px}.footer .brand{justify-self:center}}
